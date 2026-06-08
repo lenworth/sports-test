@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Asteroid Math Rescue — Sports Academy Games</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>🚀 Asteroid Math Rescue</h1>
+      <span class="badge" id="hud-tier">Tier 1</span>
+    </header>
+
+    <div id="hud">
+      <div class="hud-item">
+        <span>⭐</span>
+        <span id="hud-score">0</span>
+      </div>
+      <div class="hud-item">
+        <span>🔥</span>
+        <span id="hud-streak">x1</span>
+      </div>
+      <div class="hud-item">
+        <span id="hud-lives">❤️❤️❤️</span>
+      </div>
+      <div class="hud-item">
+        <span class="label">WAVE</span>
+        <span id="hud-wave">0/10</span>
+      </div>
+    </div>
+
+    <div id="game-container">
+      <canvas id="game-canvas"></canvas>
+      <button id="btn-play">▶ PLAY</button>
+    </div>
+
+    <div id="controls">
+      <button class="ctrl-btn" id="btn-left">◀ LEFT</button>
+      <button class="ctrl-btn" id="btn-fire">🔫 FIRE</button>
+      <button class="ctrl-btn" id="btn-right">RIGHT ▶</button>
+    </div>
+
+    <footer id="multiplayer-status">Loading...</footer>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
